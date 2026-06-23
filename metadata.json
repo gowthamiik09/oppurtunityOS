@@ -1,0 +1,6 @@
+{
+  "name": "OpportunityOS",
+  "description": "Multi-agent AI Opportunity Intelligence Platform that helps creators, freelancers, and businesses identify and extract high-value opportunities from email inboxes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

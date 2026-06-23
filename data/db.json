@@ -1,0 +1,213 @@
+{
+  "emails": [
+    {
+      "id": "msg_spons_101",
+      "threadId": "thr_spons_101",
+      "senderName": "Sarah Jenkins",
+      "senderEmail": "sarah.jenkins@hexacorp.io",
+      "subject": "Sponsorship Inquiry - Sponsor OpportunityOS Build v1",
+      "body": "Hi Team OpportunityOS,\n\nI hope this email finds you well. I'm the VP of Brand Partnerships at HexaCorp. We have been following your growth and are extremely impressed by your AI engineering content.\n\nWe would love to sponsor your next 3 platform announcements. We are thinking of a $12,500 slot per announcement (total $37,500), consisting of a 60-second integrated video segment and a newsletter feature.\n\nCould we schedule a short 15-minute sync this Thursday at 2:00 PM EST to discuss terms? I have attached our brand guidelines PDF.\n\nBest regards,\nSarah Jenkins\nVP Partnerships, HexaCorp",
+      "snippet": "Sponsorship offer of $37,500 for integrated video and newsletter features. Requesting sync on Thursday.",
+      "date": "2026-06-23T02:01:52.748Z",
+      "isRead": false,
+      "attachments": [
+        {
+          "name": "HexaCorp_Brand_Guidelines_2026.pdf",
+          "mimeType": "application/pdf",
+          "sizeKb": 2450
+        }
+      ]
+    },
+    {
+      "id": "msg_client_202",
+      "threadId": "thr_client_202",
+      "senderName": "Michael Chen",
+      "senderEmail": "mchen@aeroflow.com",
+      "subject": "URGENT: Request for UI/UX Engineering Proposal - AeroFlow",
+      "body": "Hey OpportunityOS Builders,\n\nWe have a critical project launching in 4 weeks and our current lead frontend developer was just pulled onto another initiative.\n\nWe need a Senior React+Tailwind UI expert to build the complete dashboard screen flow for our new AeroFlow logistics platform. This is a contract role with an estimated 160 hours of work, and we are willing to pay up to $150/hour ($24,000 total budget).\n\nCan you send over your portfolio and an initial estimate by tomorrow morning? If you are available, we want to kick off this Wednesday.\n\nThanks,\nMichael Chen\nDirector of Product, AeroFlow",
+      "snippet": "High-paying React engineering contract. $24,000 budget, launching in 4 weeks. Due tomorrow.",
+      "date": "2026-06-23T00:01:52.749Z",
+      "isRead": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_rec_303",
+      "threadId": "thr_rec_303",
+      "senderName": "David Vance",
+      "senderEmail": "vance.d@stripe-careers.com",
+      "subject": "Staff GenAI / UI Software Engineer role at Stripe (Remote)",
+      "body": "Hello,\n\nI came across your GitHub repository and portfolio while researching senior full-stack engineers with deep expertise in LLMs, multi-agent frameworks, and high-fidelity React interfaces.\n\nAt Stripe, we are expanding our AI Merchant Tools team, and your profile matches our Staff Engineer requirements perfectly. The base salary range is $195,000 - $245,000 USD plus equity and full benefits.\n\nAre you open to a casual introductory chat sometime this week? Let me know your availability.\n\nBest,\nDavid Vance\nTechnical Recruiting, Stripe",
+      "snippet": "Staff GenAI Engineer position. Salary $195k - $245k + equity. Seeking intro chat.",
+      "date": "2026-06-22T16:01:52.749Z",
+      "isRead": true,
+      "attachments": []
+    },
+    {
+      "id": "msg_fin_404",
+      "threadId": "thr_fin_404",
+      "senderName": "Billing Desk",
+      "senderEmail": "billing@tailwindforce.com",
+      "subject": "Unpaid Invoice Reminder #2026-89 (Overdue by 5 Days)",
+      "body": "Hi there,\n\nThis is a reminder that Invoice #2026-89 for your TailwindForce Enterprise subscription ($1,850.00 USD) is now 5 days overdue.\n\nTo prevent any interruptions to your platform's UI compilation services, please clear this outstanding balance at your earliest convenience. You can pay directly via the secure portal link below.\n\nIf you have already processed this transaction, please disregard this automated alert.\n\nBest,\nTailwindForce Accounts Team",
+      "snippet": "Subscription invoice of $1,850 overdue by 5 days. Action required to prevent service interruption.",
+      "date": "2026-06-22T04:01:52.749Z",
+      "isRead": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_spam_505",
+      "threadId": "thr_spam_505",
+      "senderName": "CryptoAlpha Kings",
+      "senderEmail": "earn-passive@alpha-crypto-marketing.net",
+      "subject": "Earn $5,000/day passive income with this 1 simple AI bot secret!!!",
+      "body": "HELLOW!\n\nDO YOU WANT TO MAKE MILLIONS IN YOUR SLEEP???\nWe have engineered the ultimate secret AI crypto trading bot that wins 99.8% of daily trades.\nNO EXPERIENCE NEEDED! Simply transfer $250 in Solana to our secure alpha master wallet and watch your balance skyrocket.\n\nACT NOW! ONLY 15 SLOTS LEFT!\nClick here to claim your automated fortune: http://crypto-bot-scam-marketing.net",
+      "snippet": "Spam Crypto bot offer. Claims $5,000 daily passive income. Highly suspicious.",
+      "date": "2026-06-21T04:01:52.749Z",
+      "isRead": true,
+      "attachments": []
+    },
+    {
+      "id": "msg_other_606",
+      "threadId": "thr_other_606",
+      "senderName": "Alex Mercer",
+      "senderEmail": "amercer@gmail.com",
+      "subject": "Hey! Quick catchup next week?",
+      "body": "Hey,\n\nHope you've been doing awesome! It's been a while since we caught up on work or side projects.\n\nLet me know if you have some free slots next week to grab coffee or hop on a brief Zoom call. Would love to hear how OpportunityOS is shaping up!\n\nCatch you soon,\nAlex",
+      "snippet": "Personal catchup request from friend Alex. Coffee or zoom next week.",
+      "date": "2026-06-20T04:01:52.749Z",
+      "isRead": true,
+      "attachments": []
+    },
+    {
+      "id": "msg_pdf_707",
+      "threadId": "thr_pdf_707",
+      "senderName": "Global Hackathon Group",
+      "senderEmail": "partners@globalhack.org",
+      "subject": "Platform Licensing Agreement Proposal - Attached PDF",
+      "body": "Hi OpportunityOS Founders,\n\nFollowing our call last week regarding a white-label license for your AI parsing tech for our upcoming global events series, I have drafted our official Letter of Intent (LOI).\n\nI have attached the document outlining our licensing offer ($15,000 flat fee plus $2.50 per registered participant, estimating $35,000 total value).\n\nPlease review the attached PDF and send back a signed copy if everything aligns.\n\nWarm regards,\nDanielle Frost\nDirector of Global Operations",
+      "snippet": "Licensing proposal of $35k total value. Letter of Intent attached as PDF.",
+      "date": "2026-06-23T03:01:52.749Z",
+      "isRead": false,
+      "attachments": [
+        {
+          "name": "OpportunityOS_Licensing_LOI_Draft.pdf",
+          "mimeType": "application/pdf",
+          "sizeKb": 380
+        }
+      ]
+    }
+  ],
+  "opportunities": {},
+  "preferences": [
+    {
+      "id": "pref_1",
+      "term": "$10,000+",
+      "category": "SPONSORSHIP",
+      "importanceAdjustment": 20,
+      "reason": "Higher-value sponsorships are top priority",
+      "createdAt": "2026-06-23T04:01:52.749Z"
+    },
+    {
+      "id": "pref_2",
+      "term": "React",
+      "category": "CLIENT",
+      "importanceAdjustment": 15,
+      "reason": "Strong preference for React contract engineering work",
+      "createdAt": "2026-06-23T04:01:52.749Z"
+    },
+    {
+      "id": "pref_3",
+      "term": "Crypto",
+      "category": "SPAM",
+      "importanceAdjustment": -30,
+      "reason": "Heavy penalty for unsolicited crypto promotional material",
+      "createdAt": "2026-06-23T04:01:52.749Z"
+    }
+  ],
+  "digests": [
+    {
+      "date": "06/23/2026",
+      "criticalSummary": "### OpportunityOS Daily Focus Report (Tuesday, Jun 23)\n\nWe found **0 high-impact items** which require your attention today:\n\n1. **Brand Deals**: Sarah Jenkins' brand inquiry stands out with a potential video slot yield totaling **$37,500**. Recommend Thursday coffee booking.\n2. **Consulting/Freelance Pipelines**: AeroFlow’s **$24,000 React engineering proposal** is due tomorrow morning. The client requests immediate kickoff this Wednesday.\n3. **Accounts Outstanding**: 1 billing notification from **TailwindForce is 5 days overdue ($1,850)**. Action requested before midnight compilation thresholds trigger.\n\n*System heuristics running cleanly in memory mode.*",
+      "topOpportunities": [
+        {
+          "emailId": "msg_spons_101",
+          "subject": "Sponsorship Inquiry - Sponsor OpportunityOS Build v1",
+          "sender": "Sarah Jenkins",
+          "summary": "Sponsorship offer of $37,500 for integrated video and newsletter features. Requesting sync on Thursday.",
+          "importanceScore": 50,
+          "action": "Needs initial classification assessment"
+        },
+        {
+          "emailId": "msg_client_202",
+          "subject": "URGENT: Request for UI/UX Engineering Proposal - AeroFlow",
+          "sender": "Michael Chen",
+          "summary": "High-paying React engineering contract. $24,000 budget, launching in 4 weeks. Due tomorrow.",
+          "importanceScore": 50,
+          "action": "Needs initial classification assessment"
+        },
+        {
+          "emailId": "msg_rec_303",
+          "subject": "Staff GenAI / UI Software Engineer role at Stripe (Remote)",
+          "sender": "David Vance",
+          "summary": "Staff GenAI Engineer position. Salary $195k - $245k + equity. Seeking intro chat.",
+          "importanceScore": 50,
+          "action": "Needs initial classification assessment"
+        },
+        {
+          "emailId": "msg_fin_404",
+          "subject": "Unpaid Invoice Reminder #2026-89 (Overdue by 5 Days)",
+          "sender": "Billing Desk",
+          "summary": "Subscription invoice of $1,850 overdue by 5 days. Action required to prevent service interruption.",
+          "importanceScore": 50,
+          "action": "Needs initial classification assessment"
+        },
+        {
+          "emailId": "msg_spam_505",
+          "subject": "Earn $5,000/day passive income with this 1 simple AI bot secret!!!",
+          "sender": "CryptoAlpha Kings",
+          "summary": "Spam Crypto bot offer. Claims $5,000 daily passive income. Highly suspicious.",
+          "importanceScore": 50,
+          "action": "Needs initial classification assessment"
+        }
+      ],
+      "overallHealthScore": 85,
+      "systemInstruction": "Focus primarily on high-budget sponsorship slot contracts over $10K and active React contracts."
+    }
+  ],
+  "activeMode": "SANDBOX",
+  "userPreferenceMemory": {
+    "frequentlyRepliedSenders": {},
+    "preferredCategories": {
+      "SPONSORSHIP": 0,
+      "CLIENT": 0,
+      "RECRUITER": 0,
+      "FINANCE": 0,
+      "SPAM": 0,
+      "OTHER": 0
+    },
+    "userFeedback": [],
+    "responsePatterns": [
+      "Professional",
+      "Collaborative",
+      "Concise"
+    ]
+  },
+  "semanticMemory": {
+    "importantCompanies": [
+      "HexaCorp",
+      "AeroFlow",
+      "Stripe"
+    ],
+    "recurringClients": [
+      "Michael Chen",
+      "Sarah Jenkins"
+    ],
+    "userPriorities": [
+      "React",
+      "NextJS",
+      "Sponsorship",
+      "Contract"
+    ]
+  },
+  "interactionHistory": []
+}

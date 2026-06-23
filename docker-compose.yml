@@ -1,0 +1,47 @@
+version: "3.8"
+
+services:
+  # Node.js Core Backend Gateway & React Static Assets
+  node-gateway:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: opportunity_node_gateway
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    depends_on:
+      - python-service
+    networks:
+      - opportunity_net
+    restart: unless-stopped
+
+  # Python Multi-Agent & Semantic Search Pipeline
+  python-service:
+    build:
+      context: ./python_service
+      dockerfile: Dockerfile
+    container_name: opportunity_python_pipeline
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - HOST=0.0.0.0
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - CHROMA_PERSIST_DIR=/app/data/chroma_db
+    volumes:
+      - chroma_data:/app/data/chroma_db
+    networks:
+      - opportunity_net
+    restart: unless-stopped
+
+volumes:
+  chroma_data:
+    driver: local
+
+networks:
+  opportunity_net:
+    driver: bridge
